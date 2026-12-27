@@ -65,6 +65,8 @@
 
         prismlauncher
         steam
+
+        claude-code
     ];
     
     services.redshift = {
